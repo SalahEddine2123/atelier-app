@@ -1,0 +1,47 @@
+```
+# Android
+*.apk
+*.aar
+*.ap_
+build/
+.gradle/
+local.properties
+proguard/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Dependencies
+node_modules/
+vendor/
+
+# Compiled files
+*.class
+*.dex
+
+# Coverage reports
+coverage/
+*.gcov
+*.lcov
+
+# Temporary files
+*.tmp
+*.temp
+*~
+```
